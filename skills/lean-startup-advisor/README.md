@@ -10,7 +10,7 @@ Helps founders and teams turn an idea into a viable business through validated l
 - Defining and prioritizing value and growth hypotheses
 - Designing experiments and MVPs with success criteria set in advance
 - Preparing and analyzing customer interviews
-- Actionable metrics and unit economics
+- Actionable validation metrics and a quick unit economics check (full analysis lives in `business-model-advisor`)
 - Pivot-or-persevere decisions
 - Periodic progress reviews
 

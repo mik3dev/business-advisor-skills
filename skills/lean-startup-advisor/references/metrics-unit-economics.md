@@ -38,19 +38,14 @@ Choosing one primary metric at a time avoids chasing everything.
 
 Group users by arrival date (week or month) and compare their behavior over time. This shows whether product changes improve the experience of new users, which cumulative totals hide. A retention curve that flattens at a non-zero value signals that a group found value.
 
-## Unit economics
+## Unit economics: quick check
 
-Review once there is revenue or when setting the price:
+During validation, a rough check is enough to know whether the model could work:
 
-- **CAC** (customer acquisition cost) = acquisition spend in the period / new customers in the period. Include the cost of sales time when relevant.
-- **ARPU** = average revenue per user in the period.
-- **Gross margin** = (revenue − direct costs of serving the customer) / revenue.
-- **Churn** = % of customers (or revenue) lost per period.
-- **LTV** (customer lifetime value), simple approximation = ARPU × gross margin / churn for the same period.
-- **LTV/CAC**: a common benchmark of 3 or more as a healthy signal; treat it as guidance, not law.
-- **Payback** = CAC / (ARPU × gross margin), in months. It must be compatible with available cash.
+- **Contribution per customer or transaction** = revenue − variable cost to serve. If it's negative, growth only adds losses.
+- **LTV/CAC** (simple LTV = ARPU × gross margin / churn): a common benchmark is 3 or more; treat it as guidance.
 
-When the user gives numbers, calculate explicitly and show the work. When data is missing, use assumptions labeled as such and show sensitivity (what happens if churn doubles, if CAC rises 50%).
+For a full analysis (CAC by channel, payback, transaction waterfalls, sensitivity, projections, break-even), hand off to `business-model-advisor` if it's available.
 
 ## Metrics by business model
 
@@ -59,8 +54,8 @@ When the user gives numbers, calculate explicitly and show the work. When data i
 - **Payments / fintech:** active transacting users, transactions per user, net revenue per transaction after costs (processing, compliance, liquidity, fraud), fraud or chargeback rate.
 - **E-commerce:** conversion, average order value, repeat purchase rate, logistics cost per order.
 
-## Pricing
+## Pricing in validation
 
 - Price is one more hypothesis: test it, don't guess it.
-- Anchor on value to the customer and the alternative they use today, not just on cost.
 - Charging early is one of the best ways to validate value.
+- For setting prices, packaging, and offer design, hand off to `business-model-advisor` if it's available.
