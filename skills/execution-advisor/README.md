@@ -29,6 +29,13 @@ execution-advisor/
     └── templates.md
 ```
 
+## Sources
+
+This skill is inspired by the books below. It summarizes and applies their methods in original wording and is not affiliated with or endorsed by the authors or publishers. To go deeper, read the books.
+
+- John Doerr, *Measure What Matters* (2018)
+- Andrew S. Grove, *High Output Management* (1983)
+
 ## Example prompts
 
 - "Help me write OKRs for next quarter: ..."

@@ -29,6 +29,15 @@ go-to-market-advisor/
     └── templates.md
 ```
 
+## Sources
+
+This skill is inspired by the books below. It summarizes and applies their methods in original wording and is not affiliated with or endorsed by the authors or publishers. To go deeper, read the books.
+
+- Gabriel Weinberg and Justin Mares, *Traction* (2015)
+- Geoffrey A. Moore, *Crossing the Chasm* (1991)
+- Nir Eyal, *Hooked* (2014)
+- Sean Ellis and Morgan Brown, *Hacking Growth* (2017)
+
 ## Example prompts
 
 - "Which acquisition channels should I test for ...?"

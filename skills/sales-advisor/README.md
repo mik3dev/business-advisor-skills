@@ -29,6 +29,13 @@ sales-advisor/
     └── templates.md
 ```
 
+## Sources
+
+This skill is inspired by the books below. It summarizes and applies their methods in original wording and is not affiliated with or endorsed by the authors or publishers. To go deeper, read the books.
+
+- Neil Rackham, *SPIN Selling* (1988)
+- Matthew Dixon and Brent Adamson, *The Challenger Sale* (2011)
+
 ## Example prompts
 
 - "I'm about to start selling to ..., how should I structure my sales process?"

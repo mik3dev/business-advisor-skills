@@ -1,0 +1,25 @@
+{
+  "name": "business-advisor-skills",
+  "description": "Business advisor skills for founders, based on well-known business methods",
+  "owner": {
+    "name": "Miguel Acosta Bravo",
+    "url": "https://github.com/mik3dev"
+  },
+  "plugins": [
+    {
+      "name": "business-advisor",
+      "displayName": "Business Advisor",
+      "source": "./",
+      "description": "Seven business advisor skills: Lean Startup validation, business model and pricing, strategy and positioning, go-to-market, fundraising, sales, and execution",
+      "author": {
+        "name": "Miguel Acosta Bravo",
+        "url": "https://github.com/mik3dev"
+      },
+      "homepage": "https://github.com/mik3dev/business-advisor-skills",
+      "repository": "https://github.com/mik3dev/business-advisor-skills",
+      "license": "MIT",
+      "keywords": ["business", "startup", "lean-startup", "strategy", "pricing", "go-to-market", "fundraising", "sales", "okrs"],
+      "category": "business"
+    }
+  ]
+}

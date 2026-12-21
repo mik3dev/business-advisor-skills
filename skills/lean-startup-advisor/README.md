@@ -36,6 +36,14 @@ lean-startup-advisor/
     └── templates.md                  # Cards and templates for responses
 ```
 
+## Sources
+
+This skill is inspired by the books below. It summarizes and applies their methods in original wording and is not affiliated with or endorsed by the authors or publishers. To go deeper, read the books.
+
+- Eric Ries, *The Lean Startup* (2011)
+- Ash Maurya, *Running Lean* (2nd ed., 2012)
+- Rob Fitzpatrick, *The Mom Test* (2013)
+
 ## Example prompts
 
 - "Diagnose my project: ..."

@@ -29,6 +29,12 @@ fundraising-advisor/
     └── templates.md
 ```
 
+## Sources
+
+This skill is inspired by the books below. It summarizes and applies their methods in original wording and is not affiliated with or endorsed by the authors or publishers. To go deeper, read the books.
+
+- Brad Feld and Jason Mendelson, *Venture Deals* (2011)
+
 ## Example prompts
 
 - "Should I raise money now or keep bootstrapping?"

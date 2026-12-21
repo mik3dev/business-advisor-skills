@@ -29,6 +29,14 @@ business-model-advisor/
     └── templates.md
 ```
 
+## Sources
+
+This skill is inspired by the books below. It summarizes and applies their methods in original wording and is not affiliated with or endorsed by the authors or publishers. To go deeper, read the books.
+
+- Alexander Osterwalder and Yves Pigneur, *Business Model Generation* (2010)
+- Madhavan Ramanujam and Georg Tacke, *Monetizing Innovation* (2016)
+- Alex Hormozi, *$100M Offers* (2021)
+
 ## Example prompts
 
 - "Map my business model on a canvas: ..."

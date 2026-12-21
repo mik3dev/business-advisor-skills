@@ -29,6 +29,16 @@ strategy-positioning-advisor/
     └── templates.md
 ```
 
+## Sources
+
+This skill is inspired by the books below. It summarizes and applies their methods in original wording and is not affiliated with or endorsed by the authors or publishers. To go deeper, read the books.
+
+- April Dunford, *Obviously Awesome* (2019)
+- Richard Rumelt, *Good Strategy Bad Strategy* (2011)
+- W. Chan Kim and Renée Mauborgne, *Blue Ocean Strategy* (2005)
+- Clayton M. Christensen, Taddy Hall, Karen Dillon, and David S. Duncan, *Competing Against Luck* (2016)
+- Alexander Osterwalder, Yves Pigneur, Gregory Bernarda, and Alan Smith, *Value Proposition Design* (2014)
+
 ## Example prompts
 
 - "Help me position my product for ..."

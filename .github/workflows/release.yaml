@@ -1,0 +1,36 @@
+name: Release skills
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Package each skill as a zip
+        run: |
+          mkdir -p dist
+          cd skills
+          for dir in */; do
+            name="${dir%/}"
+            if [ -f "$name/SKILL.md" ]; then
+              zip -r "../dist/${name}.zip" "$name" -x "*.DS_Store"
+            fi
+          done
+          ls -l ../dist
+
+      - name: Create GitHub release with the zips
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" dist/*.zip \
+            --title "$GITHUB_REF_NAME" \
+            --generate-notes
