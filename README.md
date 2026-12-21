@@ -8,7 +8,12 @@ The skills describe each method in their own words; they don't reproduce the tex
 
 | Skill | Based on | What it helps with |
 |---|---|---|
-| [lean-startup-advisor](skills/lean-startup-advisor/) | Lean Startup, Lean Canvas, customer interviews, unit economics | Validating ideas, designing experiments and MVPs, metrics, pivot-or-persevere decisions |
+| [lean-startup-advisor](skills/lean-startup-advisor/) | Lean Startup, Lean Canvas, customer interviews | Validating ideas, designing experiments and MVPs, validation metrics, pivot-or-persevere decisions |
+| [business-model-advisor](skills/business-model-advisor/) | Business Model Canvas, value-based pricing, offer design, unit economics | Business model design, revenue models, pricing, offers, unit economics, projections |
+
+Planned: `strategy-positioning-advisor`, `go-to-market-advisor`, `fundraising-advisor`, `sales-advisor`, `execution-advisor`.
+
+Each skill has a clear scope and hands off to the others when a question belongs elsewhere, so they can be installed together without overlapping.
 
 ## Installation
 
@@ -34,7 +39,7 @@ business-advisor-skills/
 
 1. Create `skills/<skill-name>/` with a `SKILL.md` whose `name` matches the folder name.
 2. Keep `SKILL.md` short: stance, when to load each reference, and response format. Put depth in `references/`.
-3. Keep each skill self-contained: don't reference files in another skill's folder.
+3. Keep each skill self-contained: don't reference files in another skill's folder. Refer to other skills by name in a "Scope and handoffs" section, and state in the description what the skill doesn't cover.
 4. Write in English. Skills should reply in the user's language.
 5. Describe methods in your own words; don't copy text from books.
 
