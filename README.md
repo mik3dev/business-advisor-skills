@@ -12,8 +12,9 @@ The skills describe each method in their own words; they don't reproduce the tex
 | [business-model-advisor](skills/business-model-advisor/) | Business Model Canvas, value-based pricing, offer design, unit economics | Business model design, revenue models, pricing, offers, unit economics, projections |
 | [strategy-positioning-advisor](skills/strategy-positioning-advisor/) | Product positioning, good strategy, blue ocean, jobs to be done, value proposition design | Positioning, target market, differentiation, competitive analysis, business strategy |
 | [go-to-market-advisor](skills/go-to-market-advisor/) | Bullseye channel testing, crossing the chasm, habit-forming products, growth experiments | Acquisition channels, messaging, launches, beachhead segments, retention, growth |
+| [fundraising-advisor](skills/fundraising-advisor/) | Venture deal structure, investor practice, fundraising process | Whether to raise, funding sources, SAFEs and notes, term sheets, dilution, pitch decks, investor process |
 
-Planned: `fundraising-advisor`, `sales-advisor`, `execution-advisor`.
+Planned: `sales-advisor`, `execution-advisor`.
 
 Each skill has a clear scope and hands off to the others when a question belongs elsewhere, so they can be installed together without overlapping.
 
