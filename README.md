@@ -122,11 +122,14 @@ business-advisor-skills/
 │   ├── dependabot.yml          # Weekly updates for GitHub Actions
 │   ├── pull_request_template.md
 │   └── workflows/
-│       └── release.yaml        # Builds one .zip per skill on each release
+│       ├── release.yaml        # Builds one .zip per skill on each release
+│       └── validate-skills.yaml  # Checks every pull request
 ├── CONTRIBUTING.md
 ├── LICENSE
 ├── README.md
 ├── SECURITY.md
+├── scripts/
+│   └── validate_skills.py      # Skill checks, run locally and in CI
 └── skills/
     └── <skill-name>/
         ├── SKILL.md            # Required: frontmatter (name, description) + core instructions

@@ -37,7 +37,12 @@ skills/<skill-name>/
 ## Testing your change
 
 ```bash
-# Check that the skills are discovered and their frontmatter parses
+# Run the same checks as CI: Markdown only, valid frontmatter,
+# no hidden characters or HTML comments, and a list of lines to review
+python3 -m pip install pyyaml
+python3 scripts/validate_skills.py
+
+# Check that the skills are discovered by the skills CLI
 npx skills add ./ --list
 
 # Validate the Claude Code plugin marketplace
@@ -50,6 +55,7 @@ Try the skill with a few realistic questions and check that it activates when it
 
 - Keep each pull request focused on one change.
 - Fill in the pull request checklist.
+- The **validate** check must pass. It fails on non-Markdown files, invalid frontmatter, hidden characters, and HTML comments, and it flags lines and links for the reviewer.
 - All changes to `main` go through review. Changes to `skills/` are reviewed line by line before merging.
 - Workflows from first-time and external contributors need approval before they run.
 
