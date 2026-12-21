@@ -13,8 +13,9 @@ The skills describe each method in their own words; they don't reproduce the tex
 | [strategy-positioning-advisor](skills/strategy-positioning-advisor/) | Product positioning, good strategy, blue ocean, jobs to be done, value proposition design | Positioning, target market, differentiation, competitive analysis, business strategy |
 | [go-to-market-advisor](skills/go-to-market-advisor/) | Bullseye channel testing, crossing the chasm, habit-forming products, growth experiments | Acquisition channels, messaging, launches, beachhead segments, retention, growth |
 | [fundraising-advisor](skills/fundraising-advisor/) | Venture deal structure, investor practice, fundraising process | Whether to raise, funding sources, SAFEs and notes, term sheets, dilution, pitch decks, investor process |
+| [sales-advisor](skills/sales-advisor/) | Question-based discovery for large sales, insight-led selling, qualification and pipeline practice | Founder-led sales, outreach, discovery calls, buying groups, pipeline, objections, closing |
 
-Planned: `sales-advisor`, `execution-advisor`.
+Planned: `execution-advisor`.
 
 Each skill has a clear scope and hands off to the others when a question belongs elsewhere, so they can be installed together without overlapping.
 
