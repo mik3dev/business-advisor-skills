@@ -116,18 +116,23 @@ These skills are inspired by the books below. They summarize and apply the metho
 ```
 business-advisor-skills/
 ├── .claude-plugin/
-│   └── marketplace.json    # Claude Code plugin marketplace (one plugin with all skills)
+│   └── marketplace.json        # Claude Code plugin marketplace (one plugin with all skills)
 ├── .github/
+│   ├── CODEOWNERS              # Maintainer reviews every change
+│   ├── dependabot.yml          # Weekly updates for GitHub Actions
+│   ├── pull_request_template.md
 │   └── workflows/
-│       └── release.yml     # Builds one .zip per skill on each release
+│       └── release.yaml        # Builds one .zip per skill on each release
+├── CONTRIBUTING.md
 ├── LICENSE
 ├── README.md
+├── SECURITY.md
 └── skills/
     └── <skill-name>/
-        ├── SKILL.md        # Required: frontmatter (name, description) + core instructions
-        ├── README.md       # Human-facing description of the skill and its sources
-        ├── references/     # Optional: detailed guidance loaded on demand
-        └── assets/         # Optional: templates and other resources
+        ├── SKILL.md            # Required: frontmatter (name, description) + core instructions
+        ├── README.md           # Human-facing description of the skill and its sources
+        ├── references/         # Optional: detailed guidance loaded on demand
+        └── assets/             # Optional: templates and other resources
 ```
 
 ## Releasing
@@ -135,17 +140,17 @@ business-advisor-skills/
 Push a version tag to build the release and attach one `.zip` per skill:
 
 ```bash
-git tag v1.0.0
-git push origin v1.0.0
+git tag v1.2.3
+git push origin v1.2.3
 ```
 
-## Contributing a new skill
+## Contributing
 
-1. Create `skills/<skill-name>/` with a `SKILL.md` whose `name` matches the folder name. New skills under `skills/` are picked up automatically by `npx skills`, the plugin, and the release workflow.
-2. Keep `SKILL.md` short: stance, when to load each reference, and response format. Put depth in `references/`.
-3. Keep each skill self-contained: don't reference files in another skill's folder. Refer to other skills by name in a "Scope and handoffs" section, and state in the description what the skill doesn't cover.
-4. Write in English. Skills should reply in the user's language.
-5. Describe methods in your own words; don't copy text from books. List the books that inspired the skill in its README and in [Sources](#sources).
+Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request: skills are instructions that AI agents follow, so every change is reviewed line by line.
+
+## Security
+
+To report a vulnerability, including a skill that could make an agent act against its user, follow [SECURITY.md](SECURITY.md). Please don't open a public issue.
 
 ## License
 

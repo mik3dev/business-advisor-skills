@@ -1,0 +1,10 @@
+# The maintainer reviews every change.
+* @mik3dev
+
+# Skills are instructions for AI agents: review line by line.
+/skills/ @mik3dev
+
+# Workflows, plugin manifest, and security policy.
+/.github/ @mik3dev
+/.claude-plugin/ @mik3dev
+/SECURITY.md @mik3dev
