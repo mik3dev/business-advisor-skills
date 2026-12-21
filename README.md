@@ -46,6 +46,10 @@ business-advisor-skills/
 4. Write in English. Skills should reply in the user's language.
 5. Describe methods in your own words; don't copy text from books.
 
+## License
+
+[MIT](LICENSE)
+
 ## Disclaimer
 
 These skills provide general guidance. They don't replace professional legal, tax, or financial advice.
