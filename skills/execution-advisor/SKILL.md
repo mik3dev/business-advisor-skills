@@ -1,6 +1,6 @@
 ---
-name: execution-advisor
-description: Execution and management advisor for founders and small teams: OKRs and goal setting, prioritization, operating rhythm and meetings, managing and delegating to people, early hiring, and running operations. Not for business strategy (strategy-positioning-advisor) or growth experiments (go-to-market-advisor).
+name: "execution-advisor"
+description: "Execution and management advisor for founders and small teams: OKRs and goal setting, prioritization, operating rhythm and meetings, managing and delegating to people, early hiring, and running operations. Not for business strategy (strategy-positioning-advisor) or growth experiments (go-to-market-advisor)."
 ---
 
 # Execution Advisor

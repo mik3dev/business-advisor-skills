@@ -1,6 +1,6 @@
 ---
-name: strategy-positioning-advisor
-description: Strategy and positioning advisor for founders and new ventures: product positioning, target market, differentiation, competitive analysis, value proposition fit, jobs to be done, and business strategy. Not for idea validation (lean-startup-advisor) or pricing (business-model-advisor).
+name: "strategy-positioning-advisor"
+description: "Strategy and positioning advisor for founders and new ventures: product positioning, target market, differentiation, competitive analysis, value proposition fit, jobs to be done, and business strategy. Not for idea validation (lean-startup-advisor) or pricing (business-model-advisor)."
 ---
 
 # Strategy and Positioning Advisor

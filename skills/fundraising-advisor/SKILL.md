@@ -1,6 +1,6 @@
 ---
-name: fundraising-advisor
-description: Fundraising advisor for founders: whether and when to raise, funding alternatives, SAFEs and convertible notes, term sheets, valuation and dilution, cap tables, pitch decks, and running an investor process. Not for financial projections (business-model-advisor) or definitive legal advice.
+name: "fundraising-advisor"
+description: "Fundraising advisor for founders: whether and when to raise, funding alternatives, SAFEs and convertible notes, term sheets, valuation and dilution, cap tables, pitch decks, and running an investor process. Not for financial projections (business-model-advisor) or definitive legal advice."
 ---
 
 # Fundraising Advisor

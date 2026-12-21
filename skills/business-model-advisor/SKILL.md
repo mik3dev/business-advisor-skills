@@ -1,6 +1,6 @@
 ---
-name: business-model-advisor
-description: Business model and pricing advisor for founders and new ventures: Business Model Canvas, revenue models, pricing, offer design, unit economics, and simple financial projections. Not for idea validation (lean-startup-advisor) or positioning (strategy-positioning-advisor).
+name: "business-model-advisor"
+description: "Business model and pricing advisor for founders and new ventures: Business Model Canvas, revenue models, pricing, offer design, unit economics, and simple financial projections. Not for idea validation (lean-startup-advisor) or positioning (strategy-positioning-advisor)."
 ---
 
 # Business Model Advisor

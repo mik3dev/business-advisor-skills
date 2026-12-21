@@ -1,6 +1,6 @@
 ---
-name: sales-advisor
-description: Sales advisor for founders and small teams, mainly B2B: founder-led sales, prospecting and outreach, discovery calls, insight-led selling, qualification, pipeline management, objections, and closing. Not for choosing acquisition channels (go-to-market-advisor) or setting prices (business-model-advisor).
+name: "sales-advisor"
+description: "Sales advisor for founders and small teams, mainly B2B: founder-led sales, prospecting and outreach, discovery calls, insight-led selling, qualification, pipeline management, objections, and closing. Not for choosing acquisition channels (go-to-market-advisor) or setting prices (business-model-advisor)."
 ---
 
 # Sales Advisor

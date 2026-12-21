@@ -1,6 +1,6 @@
 ---
-name: go-to-market-advisor
-description: Go-to-market and growth advisor for founders and new ventures: choosing and testing acquisition channels, launch planning, messaging, crossing from early adopters to the mainstream, retention and habit loops, and growth experiments. Not for positioning (strategy-positioning-advisor) or sales process (sales-advisor).
+name: "go-to-market-advisor"
+description: "Go-to-market and growth advisor for founders and new ventures: choosing and testing acquisition channels, launch planning, messaging, crossing from early adopters to the mainstream, retention and habit loops, and growth experiments. Not for positioning (strategy-positioning-advisor) or sales process (sales-advisor)."
 ---
 
 # Go-to-Market Advisor

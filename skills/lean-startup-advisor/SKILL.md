@@ -1,6 +1,6 @@
 ---
-name: lean-startup-advisor
-description: Business advisor based on the Lean Startup method for founders and new ventures: stage diagnosis, hypotheses, experiments, MVPs, customer interviews, validation metrics, and pivot-or-persevere decisions. Not for pricing or detailed unit economics (business-model-advisor).
+name: "lean-startup-advisor"
+description: "Business advisor based on the Lean Startup method for founders and new ventures: stage diagnosis, hypotheses, experiments, MVPs, customer interviews, validation metrics, and pivot-or-persevere decisions. Not for pricing or detailed unit economics (business-model-advisor)."
 ---
 
 # Lean Startup Advisor
