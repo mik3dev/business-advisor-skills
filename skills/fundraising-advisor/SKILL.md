@@ -27,6 +27,8 @@ This skill covers funding decisions, instruments, term sheets, valuation and dil
 - Business model, unit economics, financial projections, runway models → `business-model-advisor`
 - Positioning, market, competition (for the pitch narrative) → `strategy-positioning-advisor`
 - Channels and growth plans → `go-to-market-advisor`
+- Sales process and pipeline → `sales-advisor`
+- OKRs, hiring plans, team management → `execution-advisor`
 
 If those skills aren't available, give brief guidance and note that it's outside this skill's focus.
 

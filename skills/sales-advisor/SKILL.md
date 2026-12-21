@@ -28,6 +28,7 @@ This skill covers the sales process: prospecting and direct outreach, discovery,
 - Positioning, target market, differentiation → `strategy-positioning-advisor`
 - Choosing acquisition channels, marketing messaging, launches → `go-to-market-advisor`
 - Fundraising (selling to investors) → `fundraising-advisor`
+- Sales team hiring, management, OKRs, operating rhythm → `execution-advisor`
 
 If those skills aren't available, give brief guidance and note that it's outside this skill's focus.
 

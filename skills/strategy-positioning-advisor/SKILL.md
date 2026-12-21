@@ -27,6 +27,8 @@ This skill covers positioning, target market selection, differentiation, competi
 - Business model, revenue models, pricing, offers, unit economics, projections → `business-model-advisor`
 - Channels, launch, messaging execution, crossing from early adopters to the mainstream → `go-to-market-advisor`
 - Fundraising, valuation, term sheets → `fundraising-advisor`
+- B2B sales process, discovery calls, objections → `sales-advisor`
+- Turning strategy into OKRs, priorities, and an operating rhythm → `execution-advisor`
 
 If those skills aren't available, give brief guidance and note that it's outside this skill's focus.
 

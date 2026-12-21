@@ -27,6 +27,8 @@ This skill covers validation: stage diagnosis, hypotheses, experiments, MVPs, cu
 - Target market, differentiation, competitive positioning → `strategy-positioning-advisor`
 - Channels, launch, acquisition strategy → `go-to-market-advisor`
 - Fundraising, valuation, term sheets → `fundraising-advisor`
+- B2B sales process, discovery calls, pipeline → `sales-advisor`
+- OKRs, priorities, operating rhythm, managing people, hiring → `execution-advisor`
 
 If those skills aren't available, give brief guidance and note that it's outside this skill's focus.
 

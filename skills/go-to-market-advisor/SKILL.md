@@ -29,6 +29,7 @@ This skill covers channels, launches, messaging, adoption across market segments
 - Positioning, target market, differentiation, competitive analysis → `strategy-positioning-advisor`
 - B2B sales process, discovery calls, objections, pipeline → `sales-advisor`
 - Fundraising → `fundraising-advisor`
+- OKRs, priorities, operating rhythm, hiring → `execution-advisor`
 
 If those skills aren't available, give brief guidance and note that it's outside this skill's focus.
 

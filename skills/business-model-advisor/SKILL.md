@@ -27,6 +27,8 @@ This skill covers business model design, revenue models, pricing, offers, unit e
 - Target market, differentiation, competitive positioning → `strategy-positioning-advisor`
 - Channels, launch, acquisition strategy → `go-to-market-advisor`
 - Fundraising, valuation, term sheets → `fundraising-advisor`
+- Sales process, negotiation tactics, closing → `sales-advisor`
+- OKRs, priorities, hiring and team management → `execution-advisor`
 
 If those skills aren't available, give brief guidance and note that it's outside this skill's focus.
 
