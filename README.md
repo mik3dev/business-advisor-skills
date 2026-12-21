@@ -10,8 +10,9 @@ The skills describe each method in their own words; they don't reproduce the tex
 |---|---|---|
 | [lean-startup-advisor](skills/lean-startup-advisor/) | Lean Startup, Lean Canvas, customer interviews | Validating ideas, designing experiments and MVPs, validation metrics, pivot-or-persevere decisions |
 | [business-model-advisor](skills/business-model-advisor/) | Business Model Canvas, value-based pricing, offer design, unit economics | Business model design, revenue models, pricing, offers, unit economics, projections |
+| [strategy-positioning-advisor](skills/strategy-positioning-advisor/) | Product positioning, good strategy, blue ocean, jobs to be done, value proposition design | Positioning, target market, differentiation, competitive analysis, business strategy |
 
-Planned: `strategy-positioning-advisor`, `go-to-market-advisor`, `fundraising-advisor`, `sales-advisor`, `execution-advisor`.
+Planned: `go-to-market-advisor`, `fundraising-advisor`, `sales-advisor`, `execution-advisor`.
 
 Each skill has a clear scope and hands off to the others when a question belongs elsewhere, so they can be installed together without overlapping.
 
